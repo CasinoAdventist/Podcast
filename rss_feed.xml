@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:a10="http://www.w3.org/2005/Atom">
   <channel>
     <title>Casino Adventist Church Sermons</title>
@@ -23,6 +24,23 @@
     </itunes:owner>
     <managingEditor>casinoadventist@gmail.com (Casino Adventist Church)</managingEditor>
     <a10:id>CasinoAdventistChurch</a10:id>
+
+
+
+
+
+    <item>
+      <guid isPermaLink="false">1d57b5cc-f2bd-4eae-8d58-41bb71cb20ad</guid>
+      <title>Henry - Testing</title>
+      <itunes:title>Henry - Testing</itunes:title>
+      <description>Nothing new</description>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 +1000</pubDate>
+      <a10:updated>2026-12-30T05:41:40.960Z</a10:updated>
+      <enclosure url="https://drive.google.com/uc?id=1JKOHyf_917QHSM2cZT7Em6yjtS7c7xB1" type="audio/mpeg" length="4801559" />
+      <itunes:duration>300</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
+    </item>
     <item>
       <guid isPermaLink="false">31ddf1f4-9971-4e59-8cbf-975ac1947d6c</guid>
       <title>Carina - Singing in the Rain</title>
@@ -33,6 +51,7 @@
       <enclosure url="https://drive.google.com/uc?id=1rmrbLn3A0jSEVT6bpHTxAtTNUnp8Bakd" type="audio/mpeg" length="5876648" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
     </item>
     <item>
       <guid isPermaLink="false">64dacf94-baba-443e-a4e3-e4bbaa307f0d</guid>
@@ -44,19 +63,8 @@
       <enclosure url="https://drive.google.com/uc?id=1PEI0CD4k93t-FzIi7zdj8NuzQUV271S_" type="audio/mpeg" length="4801559" />
       <itunes:duration>300</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
     </item>
-    <item>
-      <guid isPermaLink="false">1d57b5cc-f2bd-4eae-8d58-41bb71cb20ad</guid>
-      <title>Henry - Testing</title>
-      <itunes:title>Henry - Testing</itunes:title>
-      <description>Nothing new</description>
-      <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
-      <a10:updated>2026-12-30T05:41:40.960Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1JKOHyf_917QHSM2cZT7Em6yjtS7c7xB1" type="audio/mpeg" length="4801559" />
-      <itunes:duration>300</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-
     <item>
       <guid isPermaLink="false">d56f3c26-46ad-4b1f-b415-48a4b3f721c3</guid>
       <title>Test Speaker - Test</title>
@@ -67,6 +75,7 @@
       <enclosure url="https://drive.google.com/uc?id=1WrMRL_m8JND8JcYm4Rdzjg9rFajFHY5s" type="audio/mpeg" length="5876648" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
     </item>
     <item>
       <guid isPermaLink="false">2559c8b6-3681-4325-8341-47fb4b507253</guid>
@@ -78,6 +87,7 @@
       <enclosure url="https://drive.google.com/uc?id=1ys7X7lKsyA-EQ8ug3KuHRIo5Xzbi_lj5" type="audio/mpeg" length="5876648" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
     </item>
 
   </channel>
