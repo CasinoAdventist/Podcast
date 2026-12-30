@@ -30,7 +30,7 @@
       <description>Ha</description>
       <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
       <a10:updated>2026-12-30T05:54:48.017Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1PEI0CD4k93t-FzIi7zdj8NuzQUV271S_" type="audio/mpeg" length="4801559"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=1PEI0CD4k93t-FzIi7zdj8NuzQUV271S_" type="audio/mpeg" length="4801559" />
       <itunes:duration>300</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -45,17 +45,7 @@
       <itunes:duration>300</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <guid isPermaLink="false">a263a114-0a5b-42a3-ae81-190675518030</guid>
-      <title>Henry - Test</title>
-      <itunes:title>Henry - Test</itunes:title>
-      <description>Not sure</description>
-      <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
-      <a10:updated>2026-12-30T05:24:12.707Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1xSjW1HWQRgS_VyrQdPdCqL7ytpbxDcRh" type="audio/mpeg" length="4801559" />
-      <itunes:duration>300</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+
     <item>
       <guid isPermaLink="false">d56f3c26-46ad-4b1f-b415-48a4b3f721c3</guid>
       <title>Test Speaker - Test</title>
