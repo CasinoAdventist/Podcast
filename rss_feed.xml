@@ -24,13 +24,24 @@
     <managingEditor>casinoadventist@gmail.com (Casino Adventist Church)</managingEditor>
     <a10:id>CasinoAdventistChurch</a10:id>
     <item>
+      <guid isPermaLink="false">2559c8b6-3681-4325-8341-47fb4b507253</guid>
+      <title>Test Speaker - Test</title>
+      <itunes:title>Test Speaker - Test</itunes:title>
+      <description>Hi</description>
+      <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
+      <a10:updated>2026-12-30T05:14:30.209Z</a10:updated>
+      <enclosure url="https://drive.google.com/uc?id=1ys7X7lKsyA-EQ8ug3KuHRIo5Xzbi_lj5" type="audio/mpeg" length="5876648"></enclosure>
+      <itunes:duration>146</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <guid isPermaLink="false">02be6c5e-7103-4c66-9e90-632ec768d1ec</guid>
       <title>Test Speaker - Test</title>
       <itunes:title>Test Speaker - Test</itunes:title>
       <description>Hi</description>
       <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
       <a10:updated>2026-12-30T04:32:08.819Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=15_-SLnXny3uadIdGbn-DXYmS2Srq46C6" type="audio/mpeg" length="5876648"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=15_-SLnXny3uadIdGbn-DXYmS2Srq46C6" type="audio/mpeg" length="5876648" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
