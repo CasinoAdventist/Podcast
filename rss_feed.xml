@@ -28,9 +28,9 @@
       <title>Carina - Singing in the Rain</title>
       <itunes:title>Carina - Singing in the Rain</itunes:title>
       <description>no</description>
-      <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
+      <pubDate>Wed, 30 Dec 2026 11:00:00</pubDate>
       <a10:updated>2026-12-30T07:51:10.286Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1rmrbLn3A0jSEVT6bpHTxAtTNUnp8Bakd" type="audio/mpeg" length="5876648"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=1rmrbLn3A0jSEVT6bpHTxAtTNUnp8Bakd" type="audio/mpeg" length="5876648" />
       <itunes:duration>146</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
