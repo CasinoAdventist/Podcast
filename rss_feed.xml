@@ -57,6 +57,9 @@
 
 
 
+
+
+
     <item>
       <guid isPermaLink="false">d56f3c26-46ad-4b1f-b415-48a4b3f721c3</guid>
       <title>Test Speaker - Test</title>
@@ -82,13 +85,25 @@
       <itunes:season>2026</itunes:season>
     </item>
     <item>
+      <guid isPermaLink="false">0ce7a1bb-be28-4b72-93d4-cd7a398b37b6</guid>
+      <title>Carina - A 2nd try</title>
+      <itunes:title>Carina - A 2nd try</itunes:title>
+      <description>sdf</description>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +1000</pubDate>
+      <a10:updated>2026-12-31T06:18:08.146Z</a10:updated>
+      <enclosure url="https://drive.google.com/uc?id=1ntuOJ6Mvxf-bOYLZFvsZ-NfxF9WA3svf" type="audio/mpeg" length="4801559"></enclosure>
+      <itunes:duration>300</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:season>2026</itunes:season>
+    </item>
+    <item>
       <guid isPermaLink="false">c4d6385d-850f-4ebb-ac26-a752e1ebbdac</guid>
       <title>Test - Pumkin Polka</title>
       <itunes:title>Test - Pumkin Polka</itunes:title>
       <description>pdf</description>
       <pubDate>Sat, 26 Dec 2026 11:00:00 +1000</pubDate>
       <a10:updated>2026-12-31T02:38:17.045Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=18DPMrHb2iTiDK1SnLSH5hHNEVD-7R3aS" type="audio/mpeg" length="6091704"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=18DPMrHb2iTiDK1SnLSH5hHNEVD-7R3aS" type="audio/mpeg" length="6091704" />
       <itunes:duration>152</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:season>2026</itunes:season>
