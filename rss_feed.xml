@@ -94,18 +94,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:season>2026</itunes:season>
     </item>
-    <item>
-      <guid isPermaLink="false">64dacf94-baba-443e-a4e3-e4bbaa307f0d</guid>
-      <title>Test</title>
-      <itunes:title>Test</itunes:title>
-      <description>This is a test music file.</description>
-      <pubDate>Wed, 30 Dec 2026 11:00:00 +1100</pubDate>
-      <a10:updated>2026-12-30T05:54:48.017Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1PEI0CD4k93t-FzIi7zdj8NuzQUV271S_" type="audio/mpeg" length="4801559" />
-      <itunes:duration>300</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:season>2026</itunes:season>
-    </item>
+
     <item>
       <guid isPermaLink="false">83edd71a-9f54-4146-9658-9922a6cc7778</guid>
       <title>Chosic - Pumpkin Polka</title>
@@ -113,7 +102,7 @@
       <description>Great Music - another try for testing</description>
       <pubDate>Sat, 26 Dec 2026 11:00:00 +1000</pubDate>
       <a10:updated>2026-12-31T00:35:49.350Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=11Ja1mL4JvsLuUdC5jZBVWvApQ_Qqc9GO" type="audio/mpeg" length="6091704"></enclosure>
+      <enclosure url="https://drive.google.com/uc?id=11Ja1mL4JvsLuUdC5jZBVWvApQ_Qqc9GO" type="audio/mpeg" length="6091704" />
       <itunes:duration>152</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:season>2026</itunes:season>
