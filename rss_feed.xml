@@ -106,18 +106,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:season>2026</itunes:season>
     </item>
-    <item>
-      <guid isPermaLink="false">0ce7a1bb-be28-4b72-93d4-cd7a398b37b6</guid>
-      <title>Carina - A 2nd try</title>
-      <itunes:title>Carina - A 2nd try</itunes:title>
-      <description>sdf</description>
-      <pubDate>Sat, 26 Dec 2026 11:00:00 +1000</pubDate>
-      <a10:updated>2026-12-31T06:18:08.146Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1ntuOJ6Mvxf-bOYLZFvsZ-NfxF9WA3svf" type="audio/mpeg" length="4801559" />
-      <itunes:duration>300</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:season>2026</itunes:season>
-    </item>
+
 
     <item>
       <guid isPermaLink="false">3f29d58c-2dd2-443b-98ec-c8167c64d611</guid>
