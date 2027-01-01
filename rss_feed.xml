@@ -93,18 +93,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:season>2026</itunes:season>
     </item>
-    <item>
-      <guid isPermaLink="false">f266e984-153f-4c94-bfe9-0e12c344eb68</guid>
-      <title>Test - Title</title>
-      <itunes:title>Test - Title</itunes:title>
-      <description>sdfsd</description>
-      <pubDate>Sat, 26 Dec 2026 11:00:00 +1000</pubDate>
-      <a10:updated>2027-01-01T02:08:00.327Z</a10:updated>
-      <enclosure url="https://drive.google.com/uc?id=1NGuwObcrMUz4TSPForEjnBj1Jm3Xi0Kr" type="audio/mpeg" length="5876648"></enclosure>
-      <itunes:duration>146</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:season>2026</itunes:season>
-    </item>
+
     <item>
       <guid isPermaLink="false">83aa03d0-8331-420f-9962-3ffc9de0451c</guid>
       <title>Orchestra - Pumpkin</title>
